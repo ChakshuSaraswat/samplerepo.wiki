@@ -31,3 +31,7 @@ For using Postman, an example is given where we will interact with the [Tronald 
 * The response can be seen in the body tab.
 
 ![Image4](https://i.imgur.com/qaUONE4.png)
+
+* The quote is the string associated with the \"value\"
+
+![Image5](https://i.imgur.com/tKSDJYZ.jpg)
