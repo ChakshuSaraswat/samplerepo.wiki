@@ -32,6 +32,9 @@ For using Postman, an example is given where we will interact with the [Tronald 
 
 ![Image4](https://i.imgur.com/qaUONE4.png)
 
-* The quote is the string associated with the \"value\"
+* The quote is the string associated with \"value\"
 
 ![Image5](https://i.imgur.com/tKSDJYZ.jpg)
+
+
+Similarly you can explore the documentation of other APIs and interact with them.
