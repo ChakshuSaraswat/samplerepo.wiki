@@ -1,6 +1,5 @@
 # Task 2
 In this task will be about basic GET and POST requests, understanding APIs and using Postman
-## GET and POST requests
 ### What is HTTP?
 The Hypertext Transfer Protocol (HTTP) is designed to enable communications between clients and servers.
 
