@@ -16,7 +16,12 @@ We will be using Postman for sending GET and POST requests to APIs.
 You can download the app from [here](https://www.getpostman.com/)
 
 For using Postman, an example is given where we will interact with the [Tronald Dump](https://www.tronalddump.io/) API
-When you open the documentation for the API and navigate to random quote, copy the request address.
+* When you open the documentation for the API and navigate to random quote, copy the request address.
 
-![Image1](https://drive.google.com/open?id=1ckKMVhFzhCd7K43a37fXBHdI_SCYySsM)
+![Image1](https://drive.google.com/open?id=12BycKh5dlTLzvdM7COxNcclZpx8xWsgZ)
 
+* Then, open the Postman app and click on the \'+\' icon.
+
+* Paste the link and click on the \'Send\' button.
+
+* The response can be seen in the body tab.
