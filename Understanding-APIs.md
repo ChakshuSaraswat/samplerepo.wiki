@@ -22,6 +22,12 @@ For using Postman, an example is given where we will interact with the [Tronald 
 
 * Then, open the Postman app and click on the \'+\' icon.
 
+![Image2](https://drive.google.com/open?id=1JVjGGEHA7OB0-b-sAURsNFfCKisZ36-P)
+
 * Paste the link and click on the \'Send\' button.
 
+![Image3](https://drive.google.com/open?id=1H_hXOLf3Bb97Sga3g2wKGrlW6Olrm23y)
+
 * The response can be seen in the body tab.
+
+![Image4](https://drive.google.com/open?id=1VAdoj8CPCr72nwa4CqGEmB8Ms2vOMS9q)
