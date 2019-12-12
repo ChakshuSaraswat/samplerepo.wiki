@@ -18,16 +18,16 @@ You can download the app from [here](https://www.getpostman.com/)
 For using Postman, an example is given where we will interact with the [Tronald Dump](https://www.tronalddump.io/) API
 * When you open the [documentation for the API](https://docs.tronalddump.io/) and navigate to random quote, copy the request address.
 
-![Image1](https://drive.google.com/open?id=12BycKh5dlTLzvdM7COxNcclZpx8xWsgZ)
+![Image1](https://i.imgur.com/vsHSRdI.png)
 
 * Then, open the Postman app and click on the \'+\' icon.
 
-![Image2](https://drive.google.com/open?id=1JVjGGEHA7OB0-b-sAURsNFfCKisZ36-P)
+![Image2](https://i.imgur.com/z5jeR5b.jpg)
 
 * Paste the link and click on the \'Send\' button.
 
-![Image3](https://drive.google.com/open?id=1H_hXOLf3Bb97Sga3g2wKGrlW6Olrm23y)
+![Image3](https://i.imgur.com/Q53uVcw.jpg)
 
 * The response can be seen in the body tab.
 
-![Image4](https://drive.google.com/open?id=1VAdoj8CPCr72nwa4CqGEmB8Ms2vOMS9q)
+![Image4](https://i.imgur.com/qaUONE4.png)
