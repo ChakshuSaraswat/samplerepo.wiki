@@ -11,4 +11,12 @@ Below are some fun APIs you can interact with:
 * [**Star Wars API**:](https://swapi.co/) Create the ultimate Star Wars project for your portfolio!
 * [**Pokemon API**:](https://pokeapi.co/) All the Pokémon data you’ll ever need!
 
+## Interacting with APIs
+We will be using Postman for sending GET and POST requests to APIs.
+You can download the app from [here](https://www.getpostman.com/)
+
+For using Postman, an example is given where we will interact with the [Tronald Dump](https://www.tronalddump.io/) API
+When you open the documentation for the API and navigate to random quote, copy the request address.
+
+![](https://drive.google.com/open?id=1ckKMVhFzhCd7K43a37fXBHdI_SCYySsM)
 
