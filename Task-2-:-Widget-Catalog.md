@@ -82,8 +82,7 @@ Column(
 
 ## Circular Progress Indicator
 
-It is a material design circular progress indicator, which spins to indicate that the application is busy.
-However, it can also be used for UI purposes
+CircularProgressIndicator can be used as the loading animation you see when an application is busy, or it can also be used to show the progress in terms of a pie chart or an arc
 
 ```
 CircularProgressIndicator(
@@ -125,7 +124,7 @@ Stack(
 
 ```
 
-![Imgur](https://i.imgur.com/Gq8DAf8.jpg)
+![Imgur](https://i.imgur.com/Gq8DAf8.jpg?1)
 
 The above code forms a stack of widgets as shown below: 
 
@@ -155,11 +154,11 @@ ListView(
 
 ```
 
-![Imgur](https://i.imgur.com/R7gzmdS.jpg)
+![Imgur](https://i.imgur.com/R7gzmdS.jpg?1)
 
 As you can see in above image, the blue container cannot fit in the screen, so we can scroll down in the list.
 If you would have used the Column widget instead of ListView, it would have shown an overflow. 
 
-![Imgur](https://i.imgur.com/KVqZ59L.jpg)
+![Imgur](https://i.imgur.com/KVqZ59L.jpg?1)
 
 You can see the full documentation of the ListView class, [here](https://api.flutter.dev/flutter/widgets/ListView-class.html)
