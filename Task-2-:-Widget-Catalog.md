@@ -23,8 +23,8 @@ Row(
      children: <Widget>[
          Container(child: Icon(Icons.star_border,color: Colors.deepOrange,),
              padding: EdgeInsets.all(20),),
-         Container(child: Text("Starred",style: TextStyle(fontSize: 18),),
-             padding: EdgeInsets.all(10),),
+         Container(child: Icon(Icons.people,color: Colors.deepOrange,),
+              padding: EdgeInsets.all(20),),
         ],
     )
 
@@ -58,11 +58,15 @@ You can see the full documentation for the Text class, [here](https://api.flutte
 
 ```
 Column(
-  children: <Widget>[
-    Text('Deliver features faster'),
-    Text('Craft beautiful UIs'),
-  ],
-)
+          children: <Widget>[
+            Container(
+              padding: EdgeInsets.all(10),
+              child: Text('Deliver features faster'),),
+            Container(
+              padding: EdgeInsets.all(10),
+              child: Text('Craft beautiful UIs'),)
+          ],
+        )
 
 // This adds a Column of 2 Texts
 
@@ -123,15 +127,15 @@ ListView(
   padding: const EdgeInsets.all(8),
   children: <Widget>[
     Container(
-      height: 50,
+      height: 350,
       color: Colors.red,
     ),
     Container(
-      height: 50,
+      height: 350,
       color: Colors.green,
     ),
     Container(
-      height: 50,
+      height: 350,
       color: Colors.blue,
     ),
   ],
