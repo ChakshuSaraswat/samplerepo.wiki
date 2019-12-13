@@ -10,6 +10,7 @@ To insert an Appbar in  an app, flutter provides it as a property in the Scaffol
       //This adds an AppBar which contains Klimatic as the title and has a deeporange colour
       body: Center(child: Text('My Page!')),
 ```
+![Imgur](https://i.imgur.com/9ItSPAV.jpg?1)
 
 You can see the full documentation for the AppBar class, [here](https://api.flutter.dev/flutter/material/AppBar-class.html)
 
@@ -32,6 +33,8 @@ Row(
 
 ```
 
+![Imgur](https://i.imgur.com/SrLCcnB.jpg?1)
+
 You can see the full documentation for the Icon class, [here](https://api.flutter.dev/flutter/widgets/Icon-class.html)
 
 The list of all icons available in flutter is given [here](https://api.flutter.dev/flutter/material/Icons-class.html) , under the Constants heading
@@ -50,6 +53,7 @@ Text(
 // The text is aligned to the center of the widget, the Text class is a child of.
 // The style parameter can be used for changing the colour, font height, font weight and many other properties
 ```
+![Imgur](https://i.imgur.com/xv8X6Nl.jpg?1)
 
 You can see the full documentation for the Text class, [here](https://api.flutter.dev/flutter/widgets/Text-class.html)
 
@@ -71,6 +75,9 @@ Column(
 // This adds a Column of 2 Texts
 
 ```
+
+![Imgur](https://i.imgur.com/G995SHQ.jpg?1)
+
  You can see the full documentation of the Column class, [here](https://api.flutter.dev/flutter/widgets/Column-class.html)
 
 ## Circular Progress Indicator
@@ -86,6 +93,8 @@ CircularProgressIndicator(
                           )
 
 ```
+
+![Imgur](https://i.imgur.com/jbhK5VO.jpg?1)
 
 You can see the full documentation of the CircularProgressIndicator class, [here](https://api.flutter.dev/flutter/material/CircularProgressIndicator-class.html)
 
@@ -115,6 +124,9 @@ Stack(
 ),
 
 ```
+
+![Imgur](https://i.imgur.com/Gq8DAf8.jpg)
+
 The above code forms a stack of widgets as shown below: 
 
 You can see the documentation for the Stack class, [here](https://api.flutter.dev/flutter/widgets/Stack-class.html)
@@ -142,5 +154,12 @@ ListView(
 )
 
 ```
+
+![Imgur](https://i.imgur.com/R7gzmdS.jpg)
+
+As you can see in above image, the blue container cannot fit in the screen, so we can scroll down in the list.
+If you would have used the Column widget instead of ListView, it would have shown an overflow. 
+
+![Imgur](https://i.imgur.com/KVqZ59L.jpg)
 
 You can see the full documentation of the ListView class, [here](https://api.flutter.dev/flutter/widgets/ListView-class.html)
