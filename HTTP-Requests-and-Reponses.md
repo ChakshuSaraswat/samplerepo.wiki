@@ -21,11 +21,10 @@ Example: A client (browser) submits an HTTP request to the server; then the serv
 We will be dealing only with GET and POST methods.
 
 ## The Get Method
-The GET method requests a representation of the specified resource. Requests using GET should only retrieve data.
+The GET methods are used to receive a response from a server or API.
 
 ## The Post Method 
-The POST method is used to submit an entity to the specified resource, often causing a change in state or side effects on the server.
-
+The POST method is used to submit an entry to a server, which results in a change in state.
 ## What is HTTP Request?
 An HTTP request is made by a client, to a named host, which is located on a server. The aim of the request is to access a resource on the server.
 
